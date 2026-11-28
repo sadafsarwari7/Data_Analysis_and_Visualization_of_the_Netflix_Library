@@ -87,3 +87,20 @@ This project provided practical experience in data cleaning, exploratory data an
 
 Bansal, S. (2021). *Netflix Movies and TV Shows: Listings of movies and TV shows on Netflix*. Kaggle.
 
+## Visualisation of Analysis
+
+#### Distribution of content release 
+<img src="Screenshot 2026-11-28 at 17.00.27.png" width="700">
+
+#### Library Release Era
+<img src="Screenshot 2026-11-28 at 17.01.12.png" width="700">
+
+#### Movie Runtime and Release Year
+<img src="Screenshot 2026-11-28 at 17.00.55.png" width="700">
+
+#### Content Added Year_Over_Year
+<img src="Screenshot 2026-11-28 at 17.01.27.png" width="700">
+
+#### Common Genres 
+<img src="Screenshot 2026-11-28 at 17.03.50.png" width="700">
+
